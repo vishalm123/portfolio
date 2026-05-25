@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vishal Mamluskar — Software Engineer</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="preloading">
+
+<!-- PRELOADER B — TERMINAL BOOT -->
+<div id="preloader">
+  <svg id="preloader-svg" aria-hidden="true">
+    <path id="preloader-path" fill="#030507"/>
+  </svg>
+  <div id="preloader-logo">VM_</div>
+  <div id="preloader-lines"></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">VM</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="nav-drawer" id="nav-drawer">
+  <a href="#about"    onclick="closeDrawer()">About</a>
+  <a href="#skills"   onclick="closeDrawer()">Skills</a>
+  <a href="#projects" onclick="closeDrawer()">Projects</a>
+  <a href="#resume"   onclick="closeDrawer()">Resume</a>
+  <a href="#contact"  onclick="closeDrawer()">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="content">
+  <section id="hero" style="position:relative;">
+    <!-- THREE.JS DOTTED SURFACE — hero only -->
+    <div id="hero-canvas-wrap">
+      <canvas id="dotted-canvas"></canvas>
+      <div class="vignette"></div>
+    </div>
+    <div class="hero-eyebrow reveal">Software Engineer · M.S. CS @ Hofstra</div>
+    <h1 class="hero-heading reveal">
+      <span class="lit">VISHAL</span><br>
+      <span class="stroke">MAMLUSKAR</span>
+    </h1>
+    <div class="hero-bottom reveal">
+      <p class="hero-desc">
+        Building production automation tools, full-stack dashboards, and AI-powered applications. Skilled in Python, Django, Java Spring Boot, and cloud platforms GCP & Azure. Pursuing M.S. CS at Hofstra University (GPA 3.9).
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-fill">View work →</a>
+        <a href="#contact" class="btn btn-outline">Hire me</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="sec-label reveal">01 — About</div>
+    <h2 class="sec-title reveal">Who I am</h2>
+    <div class="about-layout reveal">
+      <div class="about-text">
+        <p>I'm a <strong>software engineer</strong> based in New York, with hands-on experience building production automation tools, full-stack web dashboards, and AI-powered applications.</p>
+        <div class="about-callout">BUILDING THINGS<br>THAT MATTER.</div>
+        <p>Currently pursuing an <strong>M.S. in Computer Science at Hofstra University</strong> (GPA 3.9). Previously a Software Engineering Intern at a confidential company where I engineered automated data pipelines, browser automation tools, and interactive operational dashboards used daily by cross-functional teams.</p>
+        <p>I believe great software removes friction. I care about clean architecture, reliable automation, and delivering solutions that actually reduce manual effort for the people who use them.</p>
+        <p>Outside of code — exploring AI tooling, building with LLMs, and experimenting with new frameworks.</p>
+      </div>
+      <div>
+        <table class="info-table">
+          <tr><td>Name</td><td>Vishal Mamluskar</td></tr>
+          <tr><td>Location</td><td>New York</td></tr>
+          <tr><td>Role</td><td>Software Engineer</td></tr>
+          <tr><td>Education</td><td>M.S. CS · Hofstra (3.9 GPA)</td></tr>
+          <tr><td>Focus</td><td>Automation · Full-Stack · AI</td></tr>
+          <tr><td>Stack</td><td>Python · Django · Java · GCP</td></tr>
+          <!-- <tr><td>Status</td><td style="color:var(--accent);">Open to work ✓</td></tr> -->
+          <tr><td>Languages</td><td>English · Marathi · Hindi</td></tr>
+        </table>
+        <div style="margin-top:2rem; display:flex; gap:2rem;">
+          <div>
+            <div style="font-family:var(--font-display); font-size:2.5rem; color:var(--accent); line-height:1;">4</div>
+            <div style="font-family:var(--font-mono); font-size:10px; letter-spacing:0.1em; color:var(--muted); text-transform:uppercase; margin-top:0.3rem;">Projects built</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display); font-size:2.5rem; color:var(--accent); line-height:1;">3.9</div>
+            <div style="font-family:var(--font-mono); font-size:10px; letter-spacing:0.1em; color:var(--muted); text-transform:uppercase; margin-top:0.3rem;">M.S. GPA</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display); font-size:2.5rem; color:var(--accent); line-height:1;">50%</div>
+            <div style="font-family:var(--font-mono); font-size:10px; letter-spacing:0.1em; color:var(--muted); text-transform:uppercase; margin-top:0.3rem;">Efficiency Boost Automating workflows</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-label reveal">02 — Skills</div>
+    <h2 class="sec-title reveal">What I build with</h2>
+
+    <div class="skills-layout reveal">
+      <div class="skill-block">
+        <div class="skill-block-label">Languages</div>
+        <div class="chips">
+          <span class="chip chip-lit">Python</span>
+          <span class="chip chip-lit">Java</span>
+          <span class="chip chip-lit">JavaScript</span>
+          <span class="chip">SQL</span>
+          <span class="chip">C / C++</span>
+          <span class="chip">PHP</span>
+          <span class="chip">HTML / CSS</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="skill-block-label">Frameworks & Libraries</div>
+        <div class="chips">
+          <span class="chip chip-lit">Django</span>
+          <span class="chip chip-lit">Spring Boot</span>
+          <span class="chip chip-lit">React</span>
+          <span class="chip">Flask</span>
+          <span class="chip">Streamlit</span>
+          <span class="chip">Playwright</span>
+          <span class="chip">Pandas · NumPy</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="skill-block-label">Databases</div>
+        <div class="chips">
+          <span class="chip chip-lit">PostgreSQL</span>
+          <span class="chip chip-lit">GCP BigQuery</span>
+          <span class="chip">Notion API (NoSQL)</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="skill-block-label">Cloud & DevOps</div>
+        <div class="chips">
+          <span class="chip chip-lit">GCP</span>
+          <span class="chip chip-lit">Microsoft Azure</span>
+          <span class="chip">Git / GitHub</span>
+          <span class="chip">CI/CD</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="skill-block-label">Tools</div>
+        <div class="chips">
+          <span class="chip">VS Code</span>
+          <span class="chip">Jupyter Notebook</span>
+          <span class="chip">Google Colab</span>
+          <span class="chip">PyTorch</span>
+          <span class="chip">TensorFlow</span>
+        </div>
+      </div>
+      <div class="skill-block">
+        <div class="skill-block-label">Specialisms</div>
+        <div class="chips">
+          <span class="chip">Automation Pipelines</span>
+          <span class="chip">REST APIs</span>
+          <span class="chip">AI / LLM Integration</span>
+          <span class="chip">Data Dashboards</span>
+          <span class="chip">Browser Automation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="prof-grid reveal" style="margin-top:3rem;">
+      <div class="prof-item">
+        <div class="prof-header"><span>Python / Django</span><span>92%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:92%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-header"><span>Java / Spring Boot</span><span>80%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:80%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-header"><span>React / JavaScript</span><span>78%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:78%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-header"><span>GCP / Azure</span><span>75%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:75%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-header"><span>PostgreSQL / BigQuery</span><span>82%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:82%"></div></div>
+      </div>
+      <div class="prof-item">
+        <div class="prof-header"><span>ML / AI (PyTorch · TF)</span><span>65%</span></div>
+        <div class="prof-track"><div class="prof-fill" style="--w:65%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="sec-label reveal">03 — Projects</div>
+    <h2 class="sec-title reveal">Selected work</h2>
+
+    <div class="projects-list reveal">
+      <div class="project-row">
+        <div class="proj-num">01</div>
+        <div class="proj-body">
+          <div class="proj-title">Expense Tracker with MCP</div>
+          <div class="proj-desc">Personal finance tracking app using Streamlit connected to a Notion database as a persistent expense store. Integrated MCP (Model Context Protocol) with a locally running Gemma LLM for natural language queries over expense data — spending insights via AI, no SQL needed.</div>
+          <div class="proj-tags">
+            <span class="chip chip-lit">Python</span>
+            <span class="chip chip-lit">Streamlit</span>
+            <span class="chip">Notion API</span>
+            <span class="chip">MCP</span>
+            <span class="chip">Gemma LLM</span>
+          </div>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/vishal-mamluskar" class="proj-link">GitHub ↗</a>
+          <span style="font-family:var(--font-mono);font-size:9px;color:var(--accent);letter-spacing:0.1em;text-transform:uppercase;background:rgba(200,245,66,0.08);border:1px solid rgba(200,245,66,0.2);padding:0.2rem 0.5rem;">AI · 2025</span>
+        </div>
+      </div>
+      <div class="project-row">
+        <div class="proj-num">02</div>
+        <div class="proj-body">
+          <div class="proj-title">StudyBuddy — Group Chat App</div>
+          <div class="proj-desc">Collaborative discussion platform with Django and SQLAlchemy supporting study room creation, role-based access, and full CRUD for messages and rooms. Secure authentication, optimised database models, and scalable architecture ready for real teams.</div>
+          <div class="proj-tags">
+            <span class="chip chip-lit">Django</span>
+            <span class="chip chip-lit">SQLAlchemy</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">HTML / CSS</span>
+          </div>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/vishal-mamluskar" class="proj-link">GitHub ↗</a>
+          <span style="font-family:var(--font-mono);font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0;">May 2025</span>
+        </div>
+      </div>
+      <div class="project-row">
+        <div class="proj-num">03</div>
+        <div class="proj-body">
+          <div class="proj-title">Text Translator — Azure Cognitive</div>
+          <div class="proj-desc">Flask web app integrating Azure Text Translator API for real-time multi-language translation. Deployed to Azure App Service with secure API key management and asynchronous request handling for snappy performance at scale.</div>
+          <div class="proj-tags">
+            <span class="chip chip-lit">Python</span>
+            <span class="chip chip-lit">Flask</span>
+            <span class="chip">Azure Cognitive Services</span>
+            <span class="chip">REST API</span>
+          </div>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/vishal-mamluskar" class="proj-link">GitHub ↗</a>
+          <span style="font-family:var(--font-mono);font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0;">Jul 2025</span>
+        </div>
+      </div>
+      <div class="project-row">
+        <div class="proj-num">04</div>
+        <div class="proj-body">
+          <div class="proj-title">RESTful Employee Management — HPE</div>
+          <div class="proj-desc">RESTful web service in Java Spring Boot to manage employee records with full HTTP request/response support and JSON data upload — built as an HPE simulation. Unit tests written and executed with JUnit to validate performance and correctness end-to-end.</div>
+          <div class="proj-tags">
+            <span class="chip chip-lit">Java</span>
+            <span class="chip chip-lit">Spring Boot</span>
+            <span class="chip">REST API</span>
+            <span class="chip">JUnit</span>
+          </div>
+        </div>
+        <div class="proj-links">
+          <a href="https://github.com/vishal-mamluskar" class="proj-link">GitHub ↗</a>
+          <span style="font-family:var(--font-mono);font-size:9px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;padding:0.2rem 0;">Jul 2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume">
+    <div class="sec-label reveal">04 — Resume</div>
+    <h2 class="sec-title reveal">Experience & Education</h2>
+
+    <div class="resume-layout reveal">
+      <div>
+        <div class="res-section-title">Work experience</div>
+        <div class="exp-item">
+          <div class="exp-date">2024 — 2025</div>
+          <div class="exp-role">Software Engineering Intern</div>
+          <div class="exp-company">Confidential Company — Remote</div>
+          <div class="exp-desc">Engineered an automated data pipeline ingesting from REST APIs, GCP BigQuery, and Excel files with cache management — reducing manual data prep time by ~50% (30–40 min/day). Built custom GCP data lookup tools via Streamlit enabling analysts to query BigQuery on demand. Developed a browser automation tool (Playwright) that logs into network portals, captures graphs, and compiles daily reports in Word/PDF — saving ~40% manual effort. Built two highly interactive operational dashboards with Django, PostgreSQL, and dynamic charts used daily by a team of 5–6.</div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-date">Jun — Jul 2023</div>
+          <div class="exp-role">Virtual Intern</div>
+          <div class="exp-company">IBM SkillsBuild</div>
+          <div class="exp-desc">Completed data analytics curriculum using Python. Applied skills to a predictive analytics project — "Prediction of the Most Probable Winning Team" — using data-driven modelling techniques, trend analysis, and insight extraction from structured datasets.</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="res-section-title">Education</div>
+        <div class="edu-card">
+          <div class="edu-degree">M.S. Computer Science</div>
+          <div class="edu-school">Hofstra University · Hempstead, NY</div>
+          <div class="edu-year">Aug 2024 – Present · GPA 3.9 / 4.0</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">B.E. Computer Engineering</div>
+          <div class="edu-school">Xavier Institute of Engineering, Mumbai University · Mumbai, India</div>
+          <div class="edu-year">2020 – 2024 · CGPA 3.1 / 4.0</div>
+        </div>
+
+        <div class="res-section-title" style="margin-top:2.5rem;">Certifications</div>
+        <div class="edu-card">
+          <div class="edu-degree">Data Analysis using Python</div>
+          <div class="edu-school">University of Pennsylvania (Online)</div>
+          <div class="edu-year">Sep 2023</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-degree">Python Core</div>
+          <div class="edu-school">SoloLearn</div>
+          <div class="edu-year">Jun 2023</div>
+        </div>
+
+        <div style="margin-top:2rem;">
+          <a href="#" class="btn btn-outline">↓ Download CV (.pdf)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="sec-label reveal">05 — Contact</div>
+    <h2 class="sec-title reveal">Let's work together</h2>
+
+    <div class="contact-layout reveal">
+      <div>
+        <p class="contact-blurb">Get in touch or just say hi? I respond to every message — usually within 24 hours.</p>
+        <div class="contact-links">
+          <div class="contact-link-row">
+            <span class="link-label">Email</span>
+            <span class="link-val"><a href="mailto:vishalmproff@gmail.com">vishalmproff@gmail.com</a></span>
+          </div>
+          <div class="contact-link-row">
+            <span class="link-label">GitHub</span>
+            <span class="link-val"><a href="https://github.com/vishalm123" target="_blank">https://github.com/vishalm123</a></span>
+          </div>
+          <div class="contact-link-row">
+            <span class="link-label">LinkedIn</span>
+            <span class="link-val"><a href="https://linkedin.com/in/vishal-mamluskar" target="_blank">https://www.linkedin.com/in/vishal-mamluskar</a></span>
+          </div>
+          <div class="contact-link-row">
+            <span class="link-label">Location</span>
+            <span class="link-val">New York</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="form-stack" onsubmit="handleSubmit(event)">
+        <div class="field">
+          <label class="field-label">Name<sup>*</sup></label>
+          <input type="text" placeholder="Your name" required/>
+        </div>
+        <div class="field">
+          <label class="field-label">Email<sup>*</sup></label>
+          <input type="email" placeholder="your@email.com" required/>
+        </div>
+        <div class="field">
+          <label class="field-label">Subject<sup>*</sup></label>
+          <input type="text" placeholder="Project inquiry, collaboration..." required/>
+        </div>
+        <div class="field">
+          <label class="field-label">Message<sup>*</sup></label>
+          <textarea placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <div>
+          <button type="submit" class="btn btn-fill" id="submit-btn">Send message →</button>
+          <div id="form-ok" style="display:none; font-family:var(--font-mono); font-size:12px; color:var(--accent); margin-top:0.75rem; letter-spacing:0.08em;">
+            ✓ Message sent. I'll be in touch soon.
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">VM</div>
+    <div class="footer-copy">© 2025 Vishal Mamluskar · Built with HTML, CSS & Three.js</div>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
